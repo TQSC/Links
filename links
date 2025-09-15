@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quantity Surveying Chronicles - Links</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+      text-align: center;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .subtitle {
+      font-size: 1rem;
+      margin-bottom: 2rem;
+      color: #666;
+    }
+    .link-button {
+      display: block;
+      width: 100%;
+      padding: 1rem;
+      margin: 0.5rem 0;
+      background: #333;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+    .link-button:hover {
+      background: #555;
+    }
+    .footer {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">👷‍♂️ The Quantity Surveying Chronicles</div>
+    <div class="subtitle">Tools, knowledge, and insights for modern Quantity Surveyors</div>
+
+    <!-- Socials -->
+    <a href="https://www.youtube.com/@theqschronicles" target="_blank" class="link-button">📺 YouTube Channel</a>
+    <a href="https://www.instagram.com/theqschronicles" target="_blank" class="link-button">📸 Instagram</a>
+    <a href="https://www.linkedin.com/in/ayooluwa-kegbeyale" target="_blank" class="link-button">💼 LinkedIn</a>
+
+    <!-- Tools & Resources -->
+    <a href="#" class="link-button">🛠️ QS Starter Pack (Templates & Tools)</a>
+    <a href="https://tqsc.github.io/bar-bending-schedule/" class="link-button">📊 Bar Bending Schedule Calculator</a>
+    <a href="#" class="link-button">📑 Rate Analysis Template (Excel)</a>
+    <a href="#" class="link-button">🏗️ Bluebeam Revu Guide (Tutorial/eBook)</a>
+
+    <!-- Contact -->
+    <a href="mailto:ayooluwacode@gmail.com" class="link-button">📧 Contact Me</a>
+
+    <div class="footer">© 2025 The Quantity Surveying Chronicles</div>
+  </div>
+</body>
+</html>
